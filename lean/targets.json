@@ -9,5 +9,36 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-060834-5179-KoiralaTweneboahFoxFioriniBoundedDistances",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0c77bf1b702b30f211a6e3521c15f0144d448e813c8f86f271dec5f82094c696",
+      "source": {
+        "revision": "762ec1a42d90dc5e9977464043b7278c71764038",
+        "path": "README.md",
+        "sha256": "495dd2b0065e5011c6047d2a6418ce2bc6c0f1ddab8173194a843faaf753a2f4",
+        "authors": [
+          "Pratik Koirala",
+          "Otis Tweneboah",
+          "Nathan Fox",
+          "Eugene Fiorini"
+        ],
+        "locator": "Koirala, Tweneboah, Fox and Fiorini, OEIS A260360, revision twenty-seven, lines five to seven, second question about a fixed upper bound.",
+        "prior_credit": "Pratik Koirala, Otis Tweneboah, Nathan Fox and Eugene Fiorini posed the fixed bound question in July 2015. It extends Cino Hilliard’s earlier question about equality. Robert Israel supplied the absolute difference formula."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a single positive integer $B$ for which infinitely many indices $n\\ge2$ satisfy $D_n<B$? The same $B$ must work beyond every index threshold. Equal values at different indices count separately.",
+          "title": "Can the two largest prime factors stay within a fixed distance infinitely often?",
+          "value": "Decide whether one bound works along an infinite subsequence, allowing repeated positive distances as well as zeros."
+        },
+        "zh": {
+          "statement": "是否存在一个固定的正整数 $B$，使得有无穷多个下标 $n\\ge2$ 满足 $D_n<B$？无论下标门槛多大，都须用同一个 $B$。不同下标处相等的值分别计数。",
+          "title": "两个最大素因子之间的距离能否无穷多次小于某个固定上界？",
+          "value": "判断能否用同一个上界限制一个无穷子列，允许零值，也允许正距离反复出现。"
+        }
+      }
+    }
+  }
 }
