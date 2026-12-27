@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "I checked the first valid prime pair and the strict cutoff or strict upper bound when present. The nth prime is read at zero-based index n minus one. Its predecessor is at least two when the source index is at least two.",
+      "clause": "prime",
+      "conclusion": "The nth prime is read at zero-based index n minus one. Its predecessor is at least two when the source index is at least two.",
+      "definitions": "The frozen file takes largest prime factors of predecessors of consecutive primes and uses their natural distance. The nth prime is read at zero-based index n minus one. Its predecessor is at least two when the source index is at least two.",
+      "dependencies": "The pinned enumeration, prime-factor supremum and natural distance have the exact meanings required. The nth prime is read at zero-based index n minus one. Its predecessor is at least two when the source index is at least two.",
+      "hypotheses": "The minimum valid index ensures both prime predecessors have at least one prime divisor. The nth prime is read at zero-based index n minus one. Its predecessor is at least two when the source index is at least two.",
+      "nonvacuity": "The first pair gives zero and explicitly factored pairs give both zero and positive distances. The nth prime is read at zero-based index n minus one. Its predecessor is at least two when the source index is at least two.",
+      "quantifiers": "The source uses natural prime indices from two and the cutoff quantifier ranges over all naturals. The nth prime is read at zero-based index n minus one. Its predecessor is at least two when the source index is at least two.",
+      "scope_and_credit": "I checked the fixed four-author entry and its references for the clause's scope. The nth prime is read at zero-based index n minus one. Its predecessor is at least two when the source index is at least two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the first valid prime pair and the strict cutoff or strict upper bound when present. The finite prime-divisor set is nonempty in the assigned domain. Its supremum is the largest prime divisor, including when there is only one prime divisor.",
+      "clause": "factor",
+      "conclusion": "The finite prime-divisor set is nonempty in the assigned domain. Its supremum is the largest prime divisor, including when there is only one prime divisor.",
+      "definitions": "The frozen file takes largest prime factors of predecessors of consecutive primes and uses their natural distance. The finite prime-divisor set is nonempty in the assigned domain. Its supremum is the largest prime divisor, including when there is only one prime divisor.",
+      "dependencies": "The pinned enumeration, prime-factor supremum and natural distance have the exact meanings required. The finite prime-divisor set is nonempty in the assigned domain. Its supremum is the largest prime divisor, including when there is only one prime divisor.",
+      "hypotheses": "The minimum valid index ensures both prime predecessors have at least one prime divisor. The finite prime-divisor set is nonempty in the assigned domain. Its supremum is the largest prime divisor, including when there is only one prime divisor.",
+      "nonvacuity": "The first pair gives zero and explicitly factored pairs give both zero and positive distances. The finite prime-divisor set is nonempty in the assigned domain. Its supremum is the largest prime divisor, including when there is only one prime divisor.",
+      "quantifiers": "The source uses natural prime indices from two and the cutoff quantifier ranges over all naturals. The finite prime-divisor set is nonempty in the assigned domain. Its supremum is the largest prime divisor, including when there is only one prime divisor.",
+      "scope_and_credit": "I checked the fixed four-author entry and its references for the clause's scope. The finite prime-divisor set is nonempty in the assigned domain. Its supremum is the largest prime divisor, including when there is only one prime divisor.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the first valid prime pair and the strict cutoff or strict upper bound when present. The second argument is the predecessor of the very next prime. It uses the successor of the first one-based source index.",
+      "clause": "adjacent",
+      "conclusion": "The second argument is the predecessor of the very next prime. It uses the successor of the first one-based source index.",
+      "definitions": "The frozen file takes largest prime factors of predecessors of consecutive primes and uses their natural distance. The second argument is the predecessor of the very next prime. It uses the successor of the first one-based source index.",
+      "dependencies": "The pinned enumeration, prime-factor supremum and natural distance have the exact meanings required. The second argument is the predecessor of the very next prime. It uses the successor of the first one-based source index.",
+      "hypotheses": "The minimum valid index ensures both prime predecessors have at least one prime divisor. The second argument is the predecessor of the very next prime. It uses the successor of the first one-based source index.",
+      "nonvacuity": "The first pair gives zero and explicitly factored pairs give both zero and positive distances. The second argument is the predecessor of the very next prime. It uses the successor of the first one-based source index.",
+      "quantifiers": "The source uses natural prime indices from two and the cutoff quantifier ranges over all naturals. The second argument is the predecessor of the very next prime. It uses the successor of the first one-based source index.",
+      "scope_and_credit": "I checked the fixed four-author entry and its references for the clause's scope. The second argument is the predecessor of the very next prime. It uses the successor of the first one-based source index.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the first valid prime pair and the strict cutoff or strict upper bound when present. Natural distance is symmetric and measures absolute difference. Reversed subtraction inside an absolute value gives the same value.",
+      "clause": "dist",
+      "conclusion": "Natural distance is symmetric and measures absolute difference. Reversed subtraction inside an absolute value gives the same value.",
+      "definitions": "The frozen file takes largest prime factors of predecessors of consecutive primes and uses their natural distance. Natural distance is symmetric and measures absolute difference. Reversed subtraction inside an absolute value gives the same value.",
+      "dependencies": "The pinned enumeration, prime-factor supremum and natural distance have the exact meanings required. Natural distance is symmetric and measures absolute difference. Reversed subtraction inside an absolute value gives the same value.",
+      "hypotheses": "The minimum valid index ensures both prime predecessors have at least one prime divisor. Natural distance is symmetric and measures absolute difference. Reversed subtraction inside an absolute value gives the same value.",
+      "nonvacuity": "The first pair gives zero and explicitly factored pairs give both zero and positive distances. Natural distance is symmetric and measures absolute difference. Reversed subtraction inside an absolute value gives the same value.",
+      "quantifiers": "The source uses natural prime indices from two and the cutoff quantifier ranges over all naturals. Natural distance is symmetric and measures absolute difference. Reversed subtraction inside an absolute value gives the same value.",
+      "scope_and_credit": "I checked the fixed four-author entry and its references for the clause's scope. Natural distance is symmetric and measures absolute difference. Reversed subtraction inside an absolute value gives the same value.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the first valid prime pair and the strict cutoff or strict upper bound when present. The bound is a positive natural chosen once, before the cutoff. Any larger natural bound also includes every witness for a given finite real bound.",
+      "clause": "bound",
+      "conclusion": "The bound is a positive natural chosen once, before the cutoff. Any larger natural bound also includes every witness for a given finite real bound.",
+      "definitions": "The frozen file takes largest prime factors of predecessors of consecutive primes and uses their natural distance. The bound is a positive natural chosen once, before the cutoff. Any larger natural bound also includes every witness for a given finite real bound.",
+      "dependencies": "The pinned enumeration, prime-factor supremum and natural distance have the exact meanings required. The bound is a positive natural chosen once, before the cutoff. Any larger natural bound also includes every witness for a given finite real bound.",
+      "hypotheses": "The minimum valid index ensures both prime predecessors have at least one prime divisor. The bound is a positive natural chosen once, before the cutoff. Any larger natural bound also includes every witness for a given finite real bound.",
+      "nonvacuity": "The first pair gives zero and explicitly factored pairs give both zero and positive distances. The bound is a positive natural chosen once, before the cutoff. Any larger natural bound also includes every witness for a given finite real bound.",
+      "quantifiers": "The source uses natural prime indices from two and the cutoff quantifier ranges over all naturals. The bound is a positive natural chosen once, before the cutoff. Any larger natural bound also includes every witness for a given finite real bound.",
+      "scope_and_credit": "I checked the fixed four-author entry and its references for the clause's scope. The bound is a positive natural chosen once, before the cutoff. Any larger natural bound also includes every witness for a given finite real bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the first valid prime pair and the strict cutoff or strict upper bound when present. Each natural cutoff must have a qualifying source index strictly beyond it. No finite initial segment can establish that property.",
+      "clause": "infinite",
+      "conclusion": "Each natural cutoff must have a qualifying source index strictly beyond it. No finite initial segment can establish that property.",
+      "definitions": "The frozen file takes largest prime factors of predecessors of consecutive primes and uses their natural distance. Each natural cutoff must have a qualifying source index strictly beyond it. No finite initial segment can establish that property.",
+      "dependencies": "The pinned enumeration, prime-factor supremum and natural distance have the exact meanings required. Each natural cutoff must have a qualifying source index strictly beyond it. No finite initial segment can establish that property.",
+      "hypotheses": "The minimum valid index ensures both prime predecessors have at least one prime divisor. Each natural cutoff must have a qualifying source index strictly beyond it. No finite initial segment can establish that property.",
+      "nonvacuity": "The first pair gives zero and explicitly factored pairs give both zero and positive distances. Each natural cutoff must have a qualifying source index strictly beyond it. No finite initial segment can establish that property.",
+      "quantifiers": "The source uses natural prime indices from two and the cutoff quantifier ranges over all naturals. Each natural cutoff must have a qualifying source index strictly beyond it. No finite initial segment can establish that property.",
+      "scope_and_credit": "I checked the fixed four-author entry and its references for the clause's scope. Each natural cutoff must have a qualifying source index strictly beyond it. No finite initial segment can establish that property.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the first valid prime pair and the strict cutoff or strict upper bound when present. The inequality is strictly below the fixed bound. For natural distances this allows every distance from zero through one less than the bound.",
+      "clause": "below",
+      "conclusion": "The inequality is strictly below the fixed bound. For natural distances this allows every distance from zero through one less than the bound.",
+      "definitions": "The frozen file takes largest prime factors of predecessors of consecutive primes and uses their natural distance. The inequality is strictly below the fixed bound. For natural distances this allows every distance from zero through one less than the bound.",
+      "dependencies": "The pinned enumeration, prime-factor supremum and natural distance have the exact meanings required. The inequality is strictly below the fixed bound. For natural distances this allows every distance from zero through one less than the bound.",
+      "hypotheses": "The minimum valid index ensures both prime predecessors have at least one prime divisor. The inequality is strictly below the fixed bound. For natural distances this allows every distance from zero through one less than the bound.",
+      "nonvacuity": "The first pair gives zero and explicitly factored pairs give both zero and positive distances. The inequality is strictly below the fixed bound. For natural distances this allows every distance from zero through one less than the bound.",
+      "quantifiers": "The source uses natural prime indices from two and the cutoff quantifier ranges over all naturals. The inequality is strictly below the fixed bound. For natural distances this allows every distance from zero through one less than the bound.",
+      "scope_and_credit": "I checked the fixed four-author entry and its references for the clause's scope. The inequality is strictly below the fixed bound. For natural distances this allows every distance from zero through one less than the bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "54fc5377eb830a867145988649579381739abad4941920b78789ce269d3dd943",
+  "repository": "lean4human/L4H-20261227-060834-5179-KoiralaTweneboahFoxFioriniBoundedDistances",
+  "reviewer_operation": "site-review-eoy6A2W-p4JzlIIB1j5Ced_N5nY3vzrMMxwHcXx_tQ0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the exact text and Lean file, the original native edition and both publication languages. The index offset, adjacent primes, greatest factor, direction of the difference and infinitude quantifiers are preserved. The second question asks for one positive natural bound that works for arbitrarily late indices. Lean shows that this is equivalent to some fixed distance recurring arbitrarily late. Infinitely many zeros would suffice with bound one. No fixed recurring value is established by the finite examples.",
+  "source_digest": "495dd2b0065e5011c6047d2a6418ce2bc6c0f1ddab8173194a843faaf753a2f4",
+  "target_id": "proposition"
+}
