@@ -1,0 +1,114 @@
+{
+  "clauses": [
+    {
+      "excerpt": "prime(n)-1",
+      "id": "prime",
+      "lean_fragment": "Nat.nth Nat.Prime (n - 1) - 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "largest prime factors",
+      "id": "factor",
+      "lean_fragment": "primeFactors.sup id",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "prime(n+1)-1",
+      "id": "adjacent",
+      "lean_fragment": "shiftedLargest (n + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "absolute difference",
+      "id": "dist",
+      "lean_fragment": "Nat.dist (shiftedLargest n) (shiftedLargest (n + 1))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "some fixed upper bound",
+      "id": "bound",
+      "lean_fragment": "∃ B : ℕ, 0 < B ∧ ∀ N : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinitely many terms",
+      "id": "infinite",
+      "lean_fragment": "∀ N : ℕ, ∃ n : ℕ, 2 ≤ n ∧ N < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "below",
+      "id": "below",
+      "lean_fragment": "shiftedDistance n < B",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-762ec1a42d90dc5e9977464043b7278c71764038",
+  "reading": {
+    "en": {
+      "contribution": "Decide whether one bound works along an infinite subsequence, allowing repeated positive distances as well as zeros.",
+      "credit": "Pratik Koirala, Otis Tweneboah, Nathan Fox and Eugene Fiorini posed the fixed bound question in July 2015. It extends Cino Hilliard’s earlier question about equality. Robert Israel supplied the absolute difference formula.",
+      "motivation": "The first several distances include zero, one and two. Could a single ceiling keep catching entries however far we move along the primes?",
+      "statement": "Is there a single positive integer $B$ for which infinitely many indices $n\\ge2$ satisfy $D_n<B$? The same $B$ must work beyond every index threshold. Equal values at different indices count separately.",
+      "title": "Can the two largest prime factors stay within a fixed distance infinitely often?"
+    },
+    "zh": {
+      "contribution": "判断能否用同一个上界限制一个无穷子列，允许零值，也允许正距离反复出现。",
+      "credit": "Pratik Koirala、Otis Tweneboah、Nathan Fox 和 Eugene Fiorini 于 2015 年 7 月提出固定上界问题，推广了 Cino Hilliard 早先的相等性问题。Robert Israel 给出了绝对差公式。",
+      "motivation": "开头几项中有零、一和二。能否选定一个上界，使得无论沿素数表走多远，后面都还有小于它的项？",
+      "statement": "是否存在一个固定的正整数 $B$，使得有无穷多个下标 $n\\ge2$ 满足 $D_n<B$？无论下标门槛多大，都须用同一个 $B$。不同下标处相等的值分别计数。",
+      "title": "两个最大素因子之间的距离能否无穷多次小于某个固定上界？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-060834-5179-KoiralaTweneboahFoxFioriniBoundedDistances",
+  "review_scope": {
+    "boundary_cases": "The bound is strictly positive and is chosen before the threshold. A bound of one selects exactly zeros. An index beyond the threshold may vary with it.",
+    "correspondence": {
+      "conclusion": "Some single bound exceeds the distance at arbitrarily large indices.",
+      "correspondence": "Any finite upper bound can be enlarged to a positive integer. Conversely an integer bound is a finite bound. The strict comparison matches below. Infinite occurrence is measured by indices, so repeated distances count separately.",
+      "definitions": "The prime index is an integer at least two. The first prime has index one. Both predecessors are at least two and have prime divisors. The largest divisor among the prime factors is used each time. Distances and thresholds are nonnegative integers.",
+      "hypotheses": "Let $p_n$ denote the $n$th prime, with $p_1=2$. For each integer $n\\ge2$, let $G_n$ be the largest prime factor of $p_n-1$ and set\n$$D_n=|G_n-G_{n+1}|.$$\nThe primes used are consecutive. The subscript $n$ is the index of the smaller prime.",
+      "reviewer": "site-review-eoy6A2W-p4JzlIIB1j5Ced_N5nY3vzrMMxwHcXx_tQ0",
+      "scope": "The bound is strictly positive and is chosen before the threshold. A bound of one selects exactly zeros. An index beyond the threshold may vary with it.",
+      "source_statement": "Is there a single positive integer $B$ for which infinitely many indices $n\\ge2$ satisfy $D_n<B$? The same $B$ must work beyond every index threshold. Equal values at different indices count separately."
+    },
+    "dependencies": "Natural numbers, indexed primes, finite sets of prime factors, maximum, natural distance, order and list lookup.",
+    "domains": "The prime index is an integer at least two. The first prime has index one. Both predecessors are at least two and have prime divisors. The largest divisor among the prime factors is used each time. Distances and thresholds are nonnegative integers.",
+    "nonvacuity": "Positive bounds exist and indices are unbounded. The second index has distance zero and the third has distance one. Neither the existence of infinitely many zeros nor their absence is assumed.",
+    "preparer": "site-publication-762ec1a42d90dc5e9977464043b7278c71764038",
+    "reviewer": "site-review-eoy6A2W-p4JzlIIB1j5Ced_N5nY3vzrMMxwHcXx_tQ0",
+    "source_sha256": "495dd2b0065e5011c6047d2a6418ce2bc6c0f1ddab8173194a843faaf753a2f4",
+    "target_digest": "0c77bf1b702b30f211a6e3521c15f0144d448e813c8f86f271dec5f82094c696"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Pratik Koirala",
+      "Otis Tweneboah",
+      "Nathan Fox",
+      "Eugene Fiorini"
+    ],
+    "locator": "Koirala, Tweneboah, Fox and Fiorini, OEIS A260360, revision twenty-seven, lines five to seven, second question about a fixed upper bound.",
+    "path": "README.md",
+    "prior_credit": "Pratik Koirala, Otis Tweneboah, Nathan Fox and Eugene Fiorini posed the fixed bound question in July 2015. It extends Cino Hilliard’s earlier question about equality. Robert Israel supplied the absolute difference formula.",
+    "revision": "762ec1a42d90dc5e9977464043b7278c71764038",
+    "sha256": "495dd2b0065e5011c6047d2a6418ce2bc6c0f1ddab8173194a843faaf753a2f4"
+  },
+  "source_digest": "495dd2b0065e5011c6047d2a6418ce2bc6c0f1ddab8173194a843faaf753a2f4",
+  "sources": {
+    "README.md": {
+      "sha256": "495dd2b0065e5011c6047d2a6418ce2bc6c0f1ddab8173194a843faaf753a2f4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Nth\nimport Mathlib.Data.Nat.PrimeFin\nimport Mathlib.Data.Nat.Dist\nimport Mathlib.Data.Finset.Lattice.Fold\n\nnoncomputable def shiftedLargest (n : ℕ) : ℕ :=\n  (Nat.nth Nat.Prime (n - 1) - 1).primeFactors.sup id\n\nnoncomputable def shiftedDistance (n : ℕ) : ℕ :=\n  Nat.dist (shiftedLargest n) (shiftedLargest (n + 1))\n\ndef wishpool_target_prop : Prop :=\n  ∃ B : ℕ, 0 < B ∧ ∀ N : ℕ, ∃ n : ℕ, 2 ≤ n ∧ N < n ∧ shiftedDistance n < B\n",
+    "state": "preparing",
+    "target_digest": "0c77bf1b702b30f211a6e3521c15f0144d448e813c8f86f271dec5f82094c696"
+  },
+  "target_id": "proposition"
+}
